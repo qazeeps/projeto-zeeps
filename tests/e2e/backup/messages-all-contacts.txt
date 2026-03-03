@@ -1,0 +1,45 @@
+const { test, expect } = require('../support')
+
+test('Sem anexo pela API Local - imediata', async ({ page }) => {
+    await page.login.visit()
+    await page.login.versionSystem()
+    await page.login.submit('mariana', '200400')
+
+    await page.dashboard.isLoggedIn()
+    await page.dashboard.messages()
+
+    await page.messages.sendImmediateMessageAllContacts('API LOCAL - 556299416597', 'Olá! Testando flag "Enviar para todos os contatos" - sem anexo!')
+})
+
+test('Com anexo pela API Local - imediata', async ({ page }) => {
+    await page.login.visit()
+    await page.login.versionSystem()
+    await page.login.submit('mariana', '200400')
+
+    await page.dashboard.isLoggedIn()
+    await page.dashboard.messages()
+
+    await page.messages.sendImmediateMessageFileAllContacts('API LOCAL - 556299416597', 'Olá! Testando flag "Enviar para todos os contatos" - com anexo!')
+})
+
+test('Sem anexo pela ZAPI - IMEDIATA', async ({ page }) => {
+    await page.login.visit()
+    await page.login.versionSystem()
+    await page.login.submit('mariana', '200400')
+
+    await page.dashboard.isLoggedIn()
+    await page.dashboard.messages()
+
+    await page.messages.sendImmediateMessageAllContacts('Z-API - 556293870856', 'Olá! Testando flag "Enviar para todos os contatos" - sem anexo!')
+})
+
+test('Com anexo pela ZAPI - imediata', async ({ page }) => {
+    await page.login.visit()
+    await page.login.versionSystem()
+    await page.login.submit('mariana', '200400')
+
+    await page.dashboard.isLoggedIn()
+    await page.dashboard.messages()
+
+    await page.messages.sendImmediateMessageFileAllContacts('Z-API - 556293870856', 'Olá! Testando flag "Enviar para todos os contatos" - com anexo!')
+})

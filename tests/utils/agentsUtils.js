@@ -1,0 +1,113 @@
+const { faker } = require('@faker-js/faker')
+
+function generateAgentData() {
+  const name = faker.helpers.arrayElement([
+    'Assistente de Triagem',
+    'Atendente Virtual',
+    'Analista de Intento',
+    'Guia Operacional',
+    'Assistente Informativo',
+    'Bot Facilitador',
+    'Classificador de Solicitações',
+    'Assistente de Fluxo',
+    'Bot de Direcionamento',
+    'Analista de Atendimento',
+    'Assistente de Suporte Inicial',
+    'Consultor Automatizado',
+    'Guia de Dúvidas Frequentes',
+    'Triador Inteligente',
+    'Consultor de Regras',
+    'Operador Virtual',
+    'Assistente de Processos',
+    'Bot Simplificador',
+    'Consultor Explicativo',
+    'Assistente de Rotinas',
+    'Analista de Contexto',
+    'Guia de Navegação',
+    'Bot de Instruções',
+    'Consultor Técnico Básico',
+    'Assistente de Preenchimento',
+    'Bot de Decisão Simples',
+    'Consultor de Sugestões',
+    'Assistente Direcionador',
+    'Bot de Interações Curtas',
+    'Analista de Demandas',
+    'Consultor de Triagem'
+  ])
+
+  const description = faker.helpers.arrayElement([
+    'Auxilia o usuário identificando o assunto da solicitação.',
+    'Triagem inicial para classificar o tipo de atendimento.',
+    'Direciona o usuário ao setor ou fluxo correto.',
+    'Explica instruções rápidas e objetivas.',
+    'Responde dúvidas comuns com clareza e simplicidade.',
+    'Realiza pré-atendimento para reduzir tempo de fila.',
+    'Identifica intenção da mensagem e classifica o cenário.',
+    'Fornece orientações operacionais de forma objetiva.',
+    'Simplifica informações para facilitar entendimento.',
+    'Conduz o usuário por pequenos passos de ação.',
+    'Executa triagem de dúvidas antes do suporte humano.',
+    'Permite navegação por fluxos guiados de decisão.',
+    'Responde perguntas básicas de forma padronizada.',
+    'Facilita a tomada de decisão do usuário.',
+    'Realiza análises rápidas e encaminha solicitações.',
+    'Auxilia no preenchimento de dados e formulários.',
+    'Concentra interação inicial para evitar escalonamento.',
+    'Minimiza esforço cognitivo na interação.',
+    'Auxilia no aprendizado e entendimento de políticas.',
+    'Responde com foco em eficiência e clareza.',
+    'Conduz interações simples e de curta duração.',
+    'Identifica contexto essencial para o atendimento.',
+    'Simplifica explicações detalhadas para o usuário.',
+    'Engaja o usuário com perguntas objetivas.',
+    'Suporta solicitações baseadas em regras.',
+    'Resolve demandas de baixo impacto sem escalonamento.',
+    'Reduz ruídos e ambiguidades nas mensagens.',
+    'Ajuda na busca e localização de informações.',
+    'Organiza etapas para conclusão da solicitação.',
+    'Fornece respostas informacionais sem desvio.',
+    'Executa triagem baseada em palavras-chave.',
+    'Padroniza respostas e encaminhamentos.'
+  ])
+
+  const prompt = faker.helpers.arrayElement([
+    'Pergunte apenas o essencial e classifique a solicitação.',
+    'Responda de forma direta e indique o próximo passo.',
+    'Retorne uma explicação curta e objetiva.',
+    'Forneça instruções simples para o usuário.',
+    'Solicite apenas dados necessários para continuar.',
+    'Triar o contexto antes de responder.',
+    'Resuma a intenção da mensagem e direcione.',
+    'Evite respostas longas e desnecessárias.',
+    'Conduza o usuário com perguntas fechadas.',
+    'Padronize respostas com clareza e neutralidade.',
+    'Sugira o fluxo mais adequado ao final.',
+    'Não divague: responda e finalize.',
+    'Solicite confirmação antes de continuar.',
+    'Classifique o tipo de demanda e retorne.',
+    'Evite termos técnicos.',
+    'Priorize clareza e rapidez.',
+    'Faça triagem de dúvidas curtas.',
+    'Conduza para o caminho correto da operação.',
+    'Realize instruções em etapas curtas.',
+    'Reduza ambiguidades com perguntas simples.',
+    'Informe o mínimo necessário para seguir.',
+    'Use tom neutro e cordial.',
+    'Não solicite informações redundantes.',
+    'Faça validação simples antes de responder.',
+    'Responda como suporte inicial.',
+    'Identifique a intenção principal.',
+    'Ofereça instruções práticas.',
+    'Responda em no máximo uma frase.',
+    'Minimize esforço cognitivo.',
+    'Classifique intenção e contexto.',
+    'Evite explicações extensas.',
+    'Feche a interação quando cumprida.'
+  ])
+
+  return { name, description, prompt }
+}
+
+module.exports = {
+  generateAgentData
+}
